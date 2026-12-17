@@ -106,11 +106,10 @@ if st.button("Predict Delivery Time"):
     prediction_data = input_data.copy()
 
     # One-Hot Encoding
-    encoded_features = ohe.transform(
-        prediction_data[
-            ['Weather', 'Time_of_Day', 'Vehicle_Type']
-        ]
-    )
+    # Use the exact column names and order expected by the encoder
+    ohe_input = prediction_data[list(ohe.feature_names_in_)]
+
+    encoded_features = ohe.transform(ohe_input)
 
     encoded_df = pd.DataFrame(
         encoded_features,
