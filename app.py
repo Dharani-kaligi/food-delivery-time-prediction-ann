@@ -117,9 +117,7 @@ if st.button("Predict Delivery Time"):
     )
 
     # Ordinal Encoding
-    prediction_data[['Traffic_Level']] = traffic_mapping.transform(
-        prediction_data[['Traffic_Level']]
-    )
+    prediction_data['Traffic_Level'] = prediction_data['Traffic_Level'].map(traffic_mapping)
 
     # Drop original categorical columns
     prediction_data = prediction_data.drop(
