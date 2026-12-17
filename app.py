@@ -117,7 +117,7 @@ if st.button("Predict Delivery Time"):
     )
 
     # Ordinal Encoding
-    prediction_data[['Traffic_Level']] = ordinal_encoder.transform(
+    prediction_data[['Traffic_Level']] = traffic_mapping.transform(
         prediction_data[['Traffic_Level']]
     )
 
