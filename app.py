@@ -10,7 +10,7 @@ from tensorflow.keras.models import load_model
 # 1. Load Model and Pickle Files
 # --------------------------------
 
-model = load_model('model.h5')
+model = load_model('delivery_time_model.h5')
 
 with open('ohe.pkl', 'rb') as file:
     ohe = pickle.load(file)
