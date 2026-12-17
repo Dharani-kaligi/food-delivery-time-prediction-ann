@@ -15,8 +15,8 @@ model = load_model('delivery_time_model.h5')
 with open('ohe.pkl', 'rb') as file:
     ohe = pickle.load(file)
 
-with open('ordinal_encoder.pkl', 'rb') as file:
-    ordinal_encoder = pickle.load(file)
+with open('traffic_mapping.pkl', 'rb') as file:
+    traffic_mapping = pickle.load(file)
 
 with open('scaler.pkl', 'rb') as file:
     scaler = pickle.load(file)
